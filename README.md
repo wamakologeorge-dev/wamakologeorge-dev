@@ -1,3 +1,6 @@
+<img width="1024" height="1536" alt="file_00000000b72071f7b0e8f7dba00aad8e" src="https://github.com/user-attachments/assets/c9dce425-d293-4339-b545-5414cbaafe14" />
+
+
 <div align="center">
 
 # 🚀 George Wamakolo
