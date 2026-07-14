@@ -1,3 +1,54 @@
+# Amosclaud Vision
+
+Amosclaud is a local-first, folder-first software platform designed to let every user own and operate their own development environment.
+
+## Core Principles
+
+- Local-first development
+- Folder-first workspace
+- Self-hosted by default
+- Amosclaud-owned token authority
+- Local AI agent
+- Portable workspace
+- Docker-supported deployment
+- GitHub used for version control, not as a runtime requirement
+
+## What users receive
+
+When a user downloads Amosclaud, they receive:
+
+- Complete Amosclaud platform
+- Website
+- Dashboard
+- Local server
+- Local AI agent
+- Vault
+- Workspace
+- API
+- Docker deployment
+- Windows launcher
+
+Each installation creates its own independent workspace. Personal projects, databases, secrets, tokens, and AI models are not distributed with the repository.
+
+## Development Workflow
+
+Build locally
+→ Test locally
+→ Commit
+→ Push to GitHub
+
+GitHub stores the source code and history. Amosclaud runs on hardware owned by the user.
+
+## Long-Term Goal
+
+Amosclaud is being built as an independent software platform where users control their hardware, data, agent, and workspace while optionally connecting to amosclaud.com for official downloads and services.
+
+
+
+
+
+
+
 <img width="1024" height="1536" alt="file_00000000b72071f7b0e8f7dba00aad8e" src="https://github.com/user-attachments/assets/c9dce425-d293-4339-b545-5414cbaafe14" />
 
 
