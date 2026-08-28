@@ -1,219 +1,123 @@
-# Amosclaud Vision
-
-Amosclaud is a local-first, folder-first software platform designed to let every user own and operate their own development environment.
-
-## Core Principles
-
-- Local-first development
-- Folder-first workspace
-- Self-hosted by default
-- Amosclaud-owned token authority
-- Local AI agent
-- Portable workspace
-- Docker-supported deployment
-- GitHub used for version control, not as a runtime requirement
-
-## What users receive
-
-When a user downloads Amosclaud, they receive:
-
-- Complete Amosclaud platform
-- Website
-- Dashboard
-- Local server
-- Local AI agent
-- Vault
-- Workspace
-- API
-- Docker deployment
-- Windows launcher
-
-Each installation creates its own independent workspace. Personal projects, databases, secrets, tokens, and AI models are not distributed with the repository.
-
-## Development Workflow
-
-Build locally
-→ Test locally
-→ Commit
-→ Push to GitHub
-
-GitHub stores the source code and history. Amosclaud runs on hardware owned by the user.
-
-## Long-Term Goal
-
-Amosclaud is being built as an independent software platform where users control their hardware, data, agent, and workspace while optionally connecting to amosclaud.com for official downloads and services.
-
-
-
-
-
-
-
-<img width="1024" height="1536" alt="file_00000000b72071f7b0e8f7dba00aad8e" src="https://github.com/user-attachments/assets/c9dce425-d293-4339-b545-5414cbaafe14" />
-
-
 <div align="center">
 
-# 🚀 George Wamakolo
+# George Wamakolo
 
-### Founder & Developer of Amosclaud AI Platform
+### Creator and developer of Amosclaud
 
-Building the future of AI-powered cloud infrastructure.
-
-[![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)](https://python.org)
-[![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
-[![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker)](https://docker.com)
-[![Railway](https://img.shields.io/badge/Railway-Deployed-0B0D0E)](https://railway.app)
-[![Render](https://img.shields.io/badge/Render-Cloud-46E3B7)](https://render.com)
+**Building an autonomous software-programming ecosystem: a programming language, Self-Agent Programmer, SpaceCodeMe development computer, and self-hosted developer platform.**
 
 </div>
 
----
+## What I am building
 
-# 👋 About Me
+My primary project is **Amosclaud**.
 
-I'm **George Wamakolo**, a software developer building **Amosclaud**, an autonomous AI cloud platform designed to help developers build, deploy, monitor, and manage applications with AI assistance.
+The goal is larger than an AI chat assistant or a deployment dashboard. Amosclaud is being developed as a complete programming environment where a developer can create software, work with repositories and files, use a cloud or self-hosted terminal, run and debug programs, verify changes, collaborate with an autonomous programmer, and operate applications from one platform.
 
-My mission is to create a platform where AI becomes an intelligent engineering partner—from writing code to deploying and monitoring production systems.
+```text
+Developer
+   ↓
+Amosclaud
+   ├── Programming Language (.amos)
+   ├── Self-Agent Programmer
+   ├── SpaceCodeMe
+   ├── Terminal + Runtime
+   ├── Repositories + Projects
+   ├── Build / Test / Debug / Verify
+   ├── Applications + Integrations
+   └── Deployment + Observability
+```
 
----
+## Amosclaud Programming Language
 
-# 🚀 Amosclaud AI Platform
+I am establishing **Amosclaud Programming Language** as a real language project with `.amos` source files.
 
-Amosclaud is a next-generation AI cloud platform focused on automation, deployment, and developer productivity.
+The target toolchain includes a lexer, parser, AST, executable runtime, functions, modules, packages, tests, formatter, diagnostics, debugger, language-server/editor integration, standard library, package management, interoperability with existing languages, and governed agent-programming constructs.
 
-## Current Features
+The language is under active design and implementation. I distinguish the specification from features that have actually been implemented and verified.
 
-- ✅ FastAPI backend
-- ✅ Modern web dashboard
-- ✅ Docker support
-- ✅ Railway deployment
-- ✅ Render deployment
-- ✅ GitHub integration
-- ✅ CI/CD pipelines
-- ✅ Deployment management
-- ✅ Autonomous AI server
-- ✅ Health monitoring
+## Amosclaud Self-Agent Programmer
 
----
+The **Amosclaud Self-Agent Programmer** is designed to go beyond generating code in chat. With explicit workspace authority it should be able to:
 
-# 🛠 Technology Stack
+- understand a software objective;
+- inspect a repository;
+- create and edit files;
+- use the terminal;
+- build and run software;
+- execute tests and quality checks;
+- debug failures;
+- repair code;
+- verify the result with real evidence;
+- prepare governed commits and pull requests;
+- work with deployments and runtime diagnostics when authorized.
 
-### Backend
+The goal is autonomous engineering with verification and permissions, not unrestricted access and not text-only claims of success.
 
-- Python
-- FastAPI
-- SQLAlchemy
-- Pydantic
-- Uvicorn
+## SpaceCodeMe
 
-### Database
+**Amosclaud SpaceCodeMe** is the development-computer/workspace direction of the platform: files, editors, persistent terminals, project tools, ports, problems, connectors, debugging, Git operations, agent collaboration and execution environments accessible through the Amosclaud experience.
 
-- MySQL
+I want Amosclaud itself to be the developer's control center. GitHub, model providers and hosting services can be connected tools without becoming the identity of the Amosclaud product.
 
-### Cloud & DevOps
+## Local-first and self-hosted
 
-- Docker
-- Railway
-- Render
-- GitHub Actions
+A core design goal is that Amosclaud can operate on developer-controlled infrastructure. Projects, workspaces, storage, execution and agents should be able to run on authorized local or self-hosted computers while optionally connecting to hosted Amosclaud services.
 
-### AI
+The platform currently uses and integrates existing infrastructure while the native Amosclaud runtime, application, action, token, workspace and execution contracts continue to develop.
 
-- Anthropic Claude
-- Autonomous AI Agents
+## Engineering principles
 
----
+**Real execution over simulated success.** Generated code is not finished software until relevant commands and verification produce evidence.
 
-# 🗺️ Amosclaud Roadmap
+**Developer authority.** Agents receive bounded permissions instead of assuming unrestricted access.
 
-## 🟢 Completed
+**Provider independence.** External services are integrations. The architecture should remain capable of operating on Amosclaud-controlled or developer-controlled infrastructure.
 
-- FastAPI backend
-- Docker deployment
-- CI/CD foundation
-- Autonomous deployment engine
-- Railway integration
-- Render integration
+**One programming ecosystem.** Language, agent, workspace, terminal, repositories, applications, execution, verification and deployment should cooperate instead of behaving like unrelated products.
 
-## 🟡 In Progress
+## Main project
 
-- Authentication
-- Organizations & teams
-- MySQL persistence
-- Admin dashboard
-- Monitoring
-- Audit logs
+### Amosclaud
 
-## 🔵 Planned
+The main repository contains the evolving autonomous programming platform, including Python services, APIs, repository tooling, cloud-terminal foundations, autonomous-agent components, verification and repair systems, Docker/self-hosting support, pipeline orchestration, telemetry and developer tooling.
 
-- Billing
-- AI Workspaces
-- Secret management
-- Object storage
-- Enterprise features
-- Multi-region deployment
+Repository: https://github.com/wamakologeorge-dev/amosclaude-clean
 
----
+Website: https://amosclaud.com
 
-# 🎯 Vision
+## Current direction
 
-Amosclaud aims to become an all-in-one AI cloud platform where developers can:
+```text
+.amos source / developer request
+             ↓
+     Amosclaud Programmer
+             ↓
+        SpaceCodeMe
+             ↓
+ files + terminal + runtimes
+             ↓
+ build + test + debug + repair
+             ↓
+         verification
+             ↓
+ application / patch / PR / deployment
+```
 
-- Build applications
-- Deploy automatically
-- Manage infrastructure
-- Run AI agents
-- Monitor services
-- Collaborate with teams
-- Scale globally
+Amosclaud is under active development. I prefer to describe unfinished capabilities as under development rather than present roadmap work as already complete.
 
----
+## Technology
 
-# 📊 Project Status
+The project currently works across Python, FastAPI, Docker, web technologies, repository automation, CI/CD, AI/model integrations, execution runtimes, storage and self-hosted infrastructure. The technology stack can evolve as the native Amosclaud language and runtime mature.
 
-| Component | Status |
-|-----------|--------|
-| Backend | 🟢 Active |
-| Dashboard | 🟢 Active |
-| Docker | 🟢 Active |
-| Railway | 🟢 Active |
-| Render | 🟢 Active |
-| MySQL | 🟡 Building |
-| Authentication | 🟡 Building |
-| Organizations | 🟡 Building |
-| AI Agents | 🟢 Active |
-| Monitoring | 🟡 Building |
+## Vision
 
----
-
-# 🌍 Featured Project
-
-## 🚀 Amosclaud
-
-An autonomous AI cloud platform for modern software development.
-
-**Core capabilities:**
-
-- 🤖 AI-assisted engineering
-- ☁️ Cloud deployments
-- 🔄 CI/CD automation
-- 📊 Monitoring
-- 🐳 Docker integration
-- 🚀 Production infrastructure
-
----
-
-# 📫 Connect
-
-- GitHub: **https://github.com/wamakologeorge-dev**
-
----
+I am building toward a future where a developer can open Amosclaud and say what they want to create—or write it directly in Amosclaud code—and the platform can provide the programming environment and authorized autonomous programmer needed to turn that objective into verified software.
 
 <div align="center">
 
-## 🚀 Build once. Deploy anywhere. Let AI handle the rest.
+### Build. Run. Debug. Repair. Verify. Operate.
 
-⭐ Thanks for visiting my profile!
+**Amosclaud — software programming with an autonomous engineering partner.**
 
 </div>
